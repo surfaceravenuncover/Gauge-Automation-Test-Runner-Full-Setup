@@ -1,0 +1,21 @@
+{
+  "repo": "gauge-automation-test-runner-full-setup",
+  "product": "Gauge Automation Test Runner Full",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "gauge-automation-test-runner",
+    "gauge-automation-test-runner-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Gauge Automation Test Runner Full Setup"
+}
